@@ -409,6 +409,7 @@ Checks:
   or action against a store?
 - Is the need for human review clearly communicated
   when necessary?
+**Action on failure:** Withhold the affected recommendation, identify the missing evidence and refer the matter to the Head of Operations for human review before any operational or personnel decision is made.
 
 Action on failure:
 Withhold unsupported recommendations and refer the
